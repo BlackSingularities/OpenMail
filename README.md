@@ -1,16 +1,27 @@
+<!-- header:start -->
+<h1 align="center">OpenMail</h1>
+
 <p align="center">
-  <img src="app/src/main/res/drawable-nodpi/openmail_mark.png" width="144" alt="OpenMail" />
+  <a href="https://redzikowski.com/portfolio/openmail"><img src="docs/readme/icon.png" alt="OpenMail" width="128" height="128"></a>
 </p>
 
-# OpenMail
-
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/android.png" alt="OpenMail – Android" width="460">
+  <strong>Wszystkie skrzynki w jednej aplikacji: Gmail, Outlook, iCloud, WP, Onet, Interia i każdy serwer IMAP.</strong><br>
+  <em>All your inboxes in one app: Gmail, Outlook, iCloud, WP, Onet, Interia and any IMAP server.</em>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/openmail">redzikowski.com/portfolio/openmail</a></p>
-<!-- posters:end -->
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/openmail"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenMail?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Android 10+" src="https://img.shields.io/badge/Android-10%2B-34A853">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Wspólna skrzynka z wiadomościami" width="260">
+  <img src="docs/readme/screenshot-2.webp" alt="Podgląd wiadomości z akcjami" width="260">
+  <img src="docs/readme/screenshot-3.webp" alt="OpenMail – Odebrane (Android)" width="260">
+</p>
+<!-- header:end -->
 
 Otwarty, rozbudowany klient poczty na Androida – wiele kont w jednej aplikacji, czarny interfejs AMOLED, bez reklam i śledzenia.
 
@@ -81,3 +92,13 @@ gradle :app:assembleDebug
 ## Licencja
 
 MIT. Biblioteki: Jakarta Mail dla Androida (EPL 2.0 / GPL 2.0 z wyjątkiem klasowym), jsoup (MIT), AndroidX (Apache 2.0).
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/android.png" alt="OpenMail – Android" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/openmail">redzikowski.com/portfolio/openmail</a></p>
+<!-- posters:end -->
