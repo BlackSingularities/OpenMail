@@ -21,6 +21,7 @@ import androidx.compose.material.icons.automirrored.rounded.Undo
 import androidx.compose.material.icons.automirrored.rounded.ViewList
 import androidx.compose.material.icons.rounded.AccountCircle
 import androidx.compose.material.icons.rounded.LocalCafe
+import androidx.compose.material.icons.rounded.Payments
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.DarkMode
 import androidx.compose.material.icons.rounded.DeleteSweep
@@ -176,6 +177,9 @@ fun SettingsScreen() {
             }
             ActionRow(Icons.Rounded.LocalCafe, "Postaw kawę", "Wesprzyj rozwój na buycoffee.to") {
                 runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://buycoffee.to/adamredzikowski"))) }
+            }
+            ActionRow(Icons.Rounded.Payments, "PayPal", "Wesprzyj rozwój przez PayPal") {
+                runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://paypal.me/AdamRedzikowski"))) }
             }
             ActionRow(Icons.Rounded.Info, "Licencja", "MIT · Jakarta Mail (EPL 2.0) · jsoup (MIT)") {}
             ActionRow(Icons.AutoMirrored.Rounded.ViewList, "Wersja", BuildConfig.VERSION_NAME) {}
